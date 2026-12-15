@@ -7,7 +7,9 @@ authors = [
     { name = "Ridhhi-K", email = "43693475+Ridhhi-K@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "pyjwt>=2.15.1",
+]
 
 [project.scripts]
 rbac-enterprise-agent = "rbac_enterprise_agent:main"
